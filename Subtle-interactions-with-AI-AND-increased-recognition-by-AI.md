@@ -7,3 +7,5 @@ If AI fulfills their promises as an intelligent machine. With the machine being 
 Maybe significantly more unsettlingly, There will be a roll out of facial recognition technology that is likely to intensify later as we move into this new decade. With not only China implementing facial recognition technology but around the entire world. Governments and corporations are investing into these new kinds of methods to identify us and to interpret our behavior and activity.
 
 However, there is some push back against this new technology. San Francisco, the first major city to ban facial recognition. This ban was moved forwarded by the police and municipal agencies. Other cities will likely follow in 2020. With this new facial recognition technology, there will be people who will ultimately accept the violation. With return of increased security and benefits it will bring. There will be a fierce debate of this technology for the next few years.
+
+[<--back to homepage](https://github.com/Hjr1993331/IT115/wiki)
