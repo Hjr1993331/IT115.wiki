@@ -4,6 +4,7 @@
 2. [Increasing accuracy and availability of data AND utilization of AI in more devices](https://github.com/gedeguz007/IT115-wiki-project/wiki/Accuracy,-availability,-and-utilization-of-Artificial-Intelligence) 
 3. [Increases in Human-AI cooperation AND AI increasingly on the "edge"](https://github.com/Hjr1993331/IT115/wiki/Increases-in-Human-AI-cooperation-AND-AI-increasingly-on-the-%22edge%22) 
 4. AI increasingly used in the creation of media entertainment AND cybersecurity
-5. Subtle interactions with AI AND increased recognition by AI
+5. [Subtle interactions with AI AND increased recognition by AI](https://github.com/gulch2k/IT-115-AI-WIKI/wiki/Subtle-interactions-with-AI-AND-increased-recognition-by-AI)
+
 
 
